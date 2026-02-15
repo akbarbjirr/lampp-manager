@@ -1,0 +1,24 @@
+[package]
+name = "lampp-manager"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sysinfo = "0.30.5"
+colored = "2.1.0"
+anyhow = "1.0.79"
+tokio = { version = "1.35", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tabled = "0.15.0"
+dialoguer = "0.11.0"
+indicatif = "0.17.7"
+async-trait = "0.1.77"
+regex = "1.10.2"
+libc = "0.2"
+eframe = "0.29.1"
+egui = "0.29.1"
+poll-promise = "0.3.0"
+which = "8.0.0"
+# log = "0.4"
+# env_logger = "0.11"
